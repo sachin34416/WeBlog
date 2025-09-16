@@ -1,0 +1,26 @@
+<mat-toolbar>
+  <button mat-icon-button class="example-icon" aria-label="menu">
+    <mat-icon>menu</mat-icon>
+  </button>
+  <span class="app-title">WeBlog</span>
+  <span class="example-spacer"></span>
+
+  <button mat-button class="toolbar-btn" routerLink="/create-post">
+    Create New Post
+  </button>
+  <button mat-button class="toolbar-btn" routerLink="/view-all">
+    View All Posts
+  </button>
+  <button mat-button class="toolbar-btn" routerLink="/searchbyname">
+    Search
+  </button>
+
+  <button mat-icon-button class="example-icon favorite-icon" aria-label="heart">
+    <mat-icon>favorite</mat-icon>
+  </button>
+  <button mat-icon-button class="example-icon" aria-label="share">
+    <mat-icon>share</mat-icon>
+  </button>
+</mat-toolbar>
+
+<router-outlet></router-outlet>
